@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Give Direct Africa • Zambia &amp; Uganda Promotion</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="card" id="app">
+    <!-- LOGO -->
+    <div class="logo-area">
+      <div class="logo-icon"><i class="fas fa-hand-holding-heart"></i></div>
+      <div class="logo-text">
+        <h1>GIVE DIRECT<br>AFRICA</h1>
+        <span>🇿🇲 ZAMBIA • 🇺🇬 UGANDA PROMOTION</span>
+      </div>
+    </div>
+
+    <!-- STEP DOTS -->
+    <div class="step-indicator" id="stepIndicator">
+      <div class="step-dot active" data-step="1">1</div>
+      <div class="step-dot" data-step="2">2</div>
+      <div class="step-dot" data-step="3">3</div>
+      <div class="step-dot" data-step="4">4</div>
+      <div class="step-dot" data-step="5">5</div>
+      <div class="step-dot" data-step="6">6</div>
+      <div class="step-dot" data-step="7">7</div>
+    </div>
+
+    <!-- ========== STEP 1 (COUNTRY SELECTION) ========== -->
+    <div id="step1" class="question-container">
+      <div class="question-title">
+        <i class="fas fa-globe-africa" style="color:#008000;"></i> SELECT YOUR COUNTRY
+      </div>
+      <p class="welcome-text">
+        <span class="welcome-highlight">Welcome to Give Direct Africa!</span> Please choose your country below so we can show you the correct promotion details, phone code and packages for your region.
+      </p>
+      <div class="options" id="countryOptions">
+        <div class="option-btn" data-country="Zambia"><i class="fas fa-flag"></i> 🇿🇲 ZAMBIA</div>
+        <div class="option-btn" data-country="Uganda"><i class="fas fa-flag"></i> 🇺🇬 UGANDA</div>
+      </div>
+      <button class="btn" id="nextCountry" disabled>Continue <i class="fas fa-arrow-right"></i></button>
+    </div>
+
+    <!-- ========== STEP 2 (WELCOME + QUESTION 1) ========== -->
+    <div id="step2" class="question-container hidden">
+      <div class="question-title">
+        <i class="fas fa-gift" style="color:#FF0000;"></i> WELCOME!
+      </div>
+
+      <p class="welcome-text">
+        <span class="welcome-highlight">We are delighted to announce our Grant.</span> This year 2026 we are running <strong>PROMOTION</strong> and everyone is eligible to Apply. Please click read more below to know more about Give Direct Africa.<br>
+        <span class="welcome-sub" id="welcomeCountryLine">🌍 Zambia 🇿🇲 &amp; Uganda 🇺🇬 — 2026 Promotion</span>
+      </p>
+
+      <!-- ABOUT SECTION WITH READ MORE -->
+      <div class="about-section">
+        <button id="readMoreBtn" class="read-more-btn">Read More <i class="fas fa-chevron-down"></i></button>
+
+        <div id="aboutContent" class="about-content hidden">
+          <h3>About GiveDirect Africa</h3>
+          <p>GiveDirectly is a nonprofit organization dedicated to reducing extreme poverty by providing unconditional cash transfers directly to people in need through mobile money payment systems.</p>
+
+          <p>Founded in 2008–2009 by researchers associated with MIT and Harvard, GiveDirectly empowers individuals and families to decide how best to use financial assistance according to their personal needs, including food, healthcare, education, housing, and small business development.</p>
+
+          <p>The organization operates on a direct-giving model designed to minimize intermediaries and maximize the impact of donations. By transferring funds directly to recipients, GiveDirectly promotes dignity, transparency, and financial independence while supporting sustainable improvements in living standards by only paying its registration fee.</p>
+
+          <h4>Our Mission and Impact</h4>
+          <p>GiveDirectly has delivered more than $1 billion in mobile transaction to various mobile networks assistance to over two million people of Africa. Its operations span several countries, including Kenya, Zambia, Uganda, Rwanda, Malawi, Mozambique, the Democratic Republic of Congo, Bangladesh, and the United States.</p>
+
+          <p>In Kenya, GiveDirectly has provided substantial financial assistance to vulnerable communities across multiple counties, supporting poverty reduction initiatives and long-term research into universal basic income.</p>
+
+          <p>Our mission is to build a world where people living in extreme poverty have the resources, freedom, and opportunity to improve their lives and create a better future for themselves and their families. Pay your registration fee to our agents according to the package you can afford.</p>
+
+          <p class="about-footer">GiveDirect Africa — Putting Resources Directly into your mobile phones account or bank accounts of People Who Need Them Most.</p>
+        </div>
+      </div>
+
+      <div class="question-title question-title-sm">
+        <i class="fas fa-question-circle"></i> Is this your first time?
+      </div>
+      <div class="options" id="q1Options">
+        <div class="option-btn" data-q1="first"><i class="fas fa-check-circle"></i> ✅ It's my first time to try</div>
+        <div class="option-btn" data-q1="before"><i class="fas fa-redo-alt"></i> ✅ I have tried before..</div>
+      </div>
+      <button class="btn" id="next1" disabled>Continue <i class="fas fa-arrow-right"></i></button>
+    </div>
+    <!-- ========== STEP 3 (QUESTION 2 - PURPOSE) ========== -->
+<div id="step3" class="question-container hidden">
+  <div class="question-title">
+    <i class="fas fa-bullseye" style="color:#008000;"></i> What is your main purpose?
+  </div>
+  <div class="options" id="q2Options">
+    <div class="option-btn" data-q2="Start a business"><i class="fas fa-briefcase"></i> 1️⃣ Start a business 💼</div>
+    <div class="option-btn" data-q2="Top up a business"><i class="fas fa-chart-line"></i> 2️⃣ Top up a business 📈</div>
+    <div class="option-btn" data-q2="Pay school fees"><i class="fas fa-graduation-cap"></i> 3️⃣ Pay school fees 🎓</div>
+    <div class="option-btn" data-q2="Pay bills"><i class="fas fa-bolt"></i> 4️⃣ Pay bills 💡💧</div>
+    <div class="option-btn" data-q2="Pay rent"><i class="fas fa-home"></i> 5️⃣ Pay rent 🏠</div>
+  </div>
+  <p class="note-pink">📝 Note: Kindly use your promotion award wisely 💡✅</p>
+  <button class="btn" id="next2" disabled>Continue <i class="fas fa-arrow-right"></i></button>
+</div>
+
+<!-- ========== STEP 4 (DETAILS FORM) ========== -->
+<div id="step4" class="question-container hidden">
+  <div class="question-title">
+    <i class="fas fa-id-card" style="color:#800080;"></i> 📢 DETAILS VALIDATION FORM
+  </div>
+  <div class="form-group">
+    <label><i class="fas fa-user"></i> Full Name</label>
+    <input type="text" id="fullName" placeholder= required>
+  </div>
+  <div class="form-group">
+    <label><i class="fas fa-envelope"></i> Email Address</label>
+    <input type="email" id="email" placeholder="e.g. you@example.com" required>
+  </div>
+  <div class="form-group">
+    <label><i class="fas fa-phone-alt"></i> Active Phone Number</label>
+    <div class="phone-prefix">
+      <span id="phonePrefix">+260</span>
+      <input type="tel" id="phoneNumber" placeholder="97XXXXXXX" required>
+    </div>
+  </div>
+  <div class="form-group">
+    <label><i class="fab fa-whatsapp"></i> WhatsApp Number</label>
+    <div class="phone-prefix">
+      <span id="whatsappPrefix">+260</span>
+      <input type="tel" id="whatsappNumber" placeholder="97XXXXXXX" required>
+    </div>
+  </div>
+  <div class="form-group">
+    <label><i class="fas fa-birthday-cake"></i> Age</label>
+    <input type="number" id="age" placeholder="25 - 75" min="25" max="75" required>
+    <input type="number" id="age" placeholder="25 - 75" min="25" max="75" required>
+  </div>
+  <div class="form-group">
+    <label><i class="fas fa-briefcase"></i> Current Occupation/Job</label>
+    <input type="text" id="occupation" placeholder= required>
+  </div>
+  <div class="form-group">
+    <label><i class="fas fa-globe"></i> Country of Residence</label>
+    <input type="text" id="country" readonly>
+  </div>
+  <p class="form-note">✅ Please ensure all details are correct before submission.</p>
+  <button class="btn" id="submitDetailsBtn">Submit Details <i class="fas fa-sync-alt"></i></button>
+</div>
+<!-- ========== STEP 5 (PACKAGE SELECTION) ========== -->
+<div id="step5" class="question-container hidden">
+  <div class="question-title">
+    <i class="fas fa-crown" style="color:#FFD700;"></i> 🎉 CONGRATULATIONS! YOU QUALIFY 💥☑️
+  </div>
+  <p class="congrats-text">🌟 WELCOME TO GIVE DIRECT AFRICA FOUNDATION! 🌟<br>Which promotion are you capable of paying its registration fee?</p>
+
+  <!-- ZAMBIA PACKAGES -->
+  <div class="package-grid" id="zambiaPackages">
+    <div class="package-card" data-package="1" data-amount="5,000" data-fee="160">
+      <i class="fas fa-medal"></i><br>🥉 PACKAGE 1<br><span class="amount">5,000 ZMW</span><br><span class="fee">Fee: 160 ZMW</span>
+    </div>
+    <div class="package-card" data-package="2" data-amount="10,000" data-fee="199">
+      <i class="fas fa-medal"></i><br>🥉 PACKAGE 2<br><span class="amount">10,000 ZMW</span><br><span class="fee">Fee: 199 ZMW</span>
+    </div>
+    <div class="package-card" data-package="3" data-amount="15,000" data-fee="299">
+      <i class="fas fa-medal"></i><br>🥈 PACKAGE 3<br><span class="amount">15,000 ZMW</span><br><span class="fee">Fee: 299 ZMW</span>
+    </div>
+    <div class="package-card" data-package="4" data-amount="20,000" data-fee="399">
+      <i class="fas fa-medal"></i><br>🥈 PACKAGE 4<br><span class="amount">20,000 ZMW</span><br><span class="fee">Fee: 399 ZMW</span>
+    </div>
+    <div class="package-card" data-package="5" data-amount="25,000" data-fee="499">
+      <i class="fas fa-trophy"></i><br>🥇 PACKAGE 5<br><span class="amount">25,000 ZMW</span><br><span class="fee">Fee: 499 ZMW</span>
+    </div>
+    <div class="package-card" data-package="6" data-amount="30,000" data-fee="599">
+      <i class="fas fa-trophy"></i><br>🏆 PACKAGE 6<br><span class="amount">30,000 ZMW</span><br><span class="fee">Fee: 599 ZMW</span>
+    </div>
+    <div class="package-card" data-package="7" data-amount="40,000" data-fee="699">
+      <i class="fas fa-trophy"></i><br>🏆 PACKAGE 7<br><span class="amount">40,000 ZMW</span><br><span class="fee">Fee: 699 ZMW</span>
+    </div>
+    <div class="package-card" data-package="8" data-amount="50,000" data-fee="799">
+      <i class="fas fa-gem"></i><br>💎 PACKAGE 8<br><span class="amount">50,000 ZMW</span><br><span class="fee">Fee: 799 ZMW</span>
+    </div>
+  </div>
+
+  <!-- UGANDA PACKAGES -->
+  <div class="package-grid hidden" id="ugandaPackages">
+    <div class="package-card" data-package="1" data-amount="3,500,000" data-fee="45,000">
+      <i class="fas fa-medal"></i><br>🥉 PACKAGE 1<br><span class="amount">3,500,000 UGX</span><br><span class="fee">Fee: 45,000 UGX</span>
+    </div>
+    <div class="package-card" data-package="2" data-amount="6,328,000" data-fee="62,000">
+      <i class="fas fa-medal"></i><br>🥉 PACKAGE 2<br><span class="amount">6,328,000 UGX</span><br><span class="fee">Fee: 62,000 UGX</span>
+    </div>
+    <div class="package-card" data-package="3" data-amount="8,431,000" data-fee="82,000">
+      <i class="fas fa-medal"></i><br>🥈 PACKAGE 3<br><span class="amount">8,431,000 UGX</span><br><span class="fee">Fee: 82,000 UGX</span>
+    </div>
+    <div class="package-card" data-package="4" data-amount="10,513,000" data-fee="123,000">
+      <i class="fas fa-medal"></i><br>🥈 PACKAGE 4<br><span class="amount">10,513,000 UGX</span><br><span class="fee">Fee: 123,000 UGX</span>
+    </div>
+    <div class="package-card" data-package="5" data-amount="10,513,000" data-fee="185,000">
+      <i class="fas fa-trophy"></i><br>🥇 PACKAGE 5<br><span class="amount">10,513,000 UGX</span><br><span class="fee">Fee: 185,000 UGX</span>
+    </div>
+    <div class="package-card" data-package="6" data-amount="12,451,000" data-fee="288,000">
+      <i class="fas fa-trophy"></i><br>🏆 PACKAGE 6<br><span class="amount">12,451,000 UGX</span><br><span class="fee">Fee: 288,000 UGX</span>
+    </div>
+    <div class="package-card" data-package="7" data-amount="14,615,000" data-fee="391,000">
+      <i class="fas fa-trophy"></i><br>🏆 PACKAGE 7<br><span class="amount">14,615,000 UGX</span><br><span class="fee">Fee: 391,000 UGX</span>
+    </div>
+    <div class="package-card" data-package="8" data-amount="16,511,000" data-fee="433,000">
+      <i class="fas fa-gem"></i><br>💎 PACKAGE 8<br><span class="amount">16,511,000 UGX</span><br><span class="fee">Fee: 433,000 UGX</span>
+    </div>
+    <div class="package-card" data-package="9" data-amount="18,594,000" data-fee="659,000">
+      <i class="fas fa-gem"></i><br>💎 PACKAGE 9<br><span class="amount">18,594,000 UGX</span><br><span class="fee">Fee: 659,000 UGX</span>
+    </div>
+  </div>
+
+  <p class="package-note">📌 Select according to your financial capability.<br><strong>N/B: If you wish to register, select your limit for activation.</strong></p>
+  <button class="btn" id="nextPackageBtn" disabled>Confirm Package <i class="fas fa-check"></i></button>
+</div>
+    <!-- ========== STEP 6 (FORMAL CONGRATULATIONS LETTER) ========== -->
+    <div id="step6" class="question-container hidden">
+      <div class="question-title" style="justify-content: center; text-align: center; border-left: none; background: transparent; padding-left: 0;">
+        <span style="font-size: 1.6rem; line-height: 1.3;">🎉 CONGRATULATIONS,<br><span id="userFirstName" style="color: #FF0000;">[First Name]</span>! 🎉</span>
+      </div>
+
+      <p style="text-align: center; font-weight: 900; color: #0000FF; font-size: 1.2rem; margin-bottom: 20px; text-shadow: 1px 1px 0 #FFD700;">
+        🌟 WELCOME TO GIVE DIRECT AFRICA FOUNDATION 🌟
+      </p>
+
+      <div style="background: #ffffff; padding: 24px; border-radius: 20px; border: 2px dashed #87CEEB; font-size: 0.95rem; line-height: 1.6; color: #333; box-shadow: 0 4px 15px rgba(0,0,0,0.05);">
+        <p style="font-weight: 700; margin-bottom: 12px; font-size: 1.05rem;">Dear <span id="userFirstName2" style="color: #FF0000; font-weight: 900;">[First Name]</span>,</p>
+
+        <p style="margin-bottom: 12px;">Thank you for your interest in Give Direct Africa Foundation and our current promotion.</p>
+
+        <p style="margin-bottom: 12px;">We are pleased to acknowledge your application and provide you with a summary of the promotion details for your review.</p>
+
+        <p style="margin-bottom: 15px;">Based on the information provided, your application has been received for consideration. Please review the following details carefully:</p>
+
+        <div class="payment-summary" style="border: 2px dashed #FFA500; background: #FFF9E6; padding: 15px; border-radius: 15px; margin-bottom: 15px;">
+          <p style="margin-bottom: 8px; font-size: 1rem;">🌍 <strong>Country:</strong> <span id="displayCountry" style="color: #0000FF; font-weight: 900; font-size: 1.1rem;">Zambia</span></p>
+          <p style="margin-bottom: 8px; font-size: 1rem;">💰 <strong>Registration Fee:</strong> <span id="displayFee" style="color: #FF0000; font-weight: 900; font-size: 1.1rem;">0</span> <span class="currency-label">ZMW</span></p>
+          <p style="margin-bottom: 0; font-size: 1rem;">🎁 <strong>Proposed Grant Amount:</strong> <span id="displayAmount" style="color: #008000; font-weight: 900; font-size: 1.1rem;">0</span> <span class="currency-label">ZMW</span></p>
+        </div>
+
+        <p style="font-weight: 800; color: #0000FF; margin-bottom: 5px; margin-top: 15px;">Next Steps</p>
+        <p style="margin-bottom: 12px;">Should you wish to proceed, please review the applicable terms and conditions, eligibility requirements, and official payment instructions before making any payment.</p>
+
+        <p style="margin-bottom: 12px;">We encourage you to verify all details through the foundation's official communication channels and ensure that any fees and grant conditions are clearly explained.</p>
+
+        <p style="margin-bottom: 15px;">Thank you for your interest in Give Direct Africa Foundation. We appreciate your time and look forward to providing you with further information.</p>
+
+        <p style="margin-bottom: 0;">Kind regards,<br><strong>Give Direct Africa Foundation</strong><br><span style="color: #808080; font-size: 0.85rem;">Promotion Team</span></p>
+      </div>
+
+      <hr style="border: 1px dashed #87CEEB; margin: 25px 0 15px;">
+
+      <p class="proceed-text" style="text-align: center; margin-top: 20px; font-weight: 700;">
+        📢 DO YOU WISH TO PROCEED WITH REGISTRATION?<br>
+        <span style="font-size: 0.85rem; font-weight: normal; color: #808080;">Kindly confirm your readiness below so we can assign your payment details and finalize your application.</span>
+      </p>
+
+      <div class="options">
+        <div class="option-btn center-btn" id="readyYes"><i class="fas fa-check-circle" style="color:#008000;"></i> YES, I'M READY</div>
+        <div class="option-btn center-btn" id="readyNo"><i class="fas fa-times-circle" style="color:#FF0000;"></i> NO</div>
+      </div>
+    </div>
+
+    <!-- ========== STEP 7 (NETWORK SELECTION & WHATSAPP) ========== -->
+    <div id="step7" class="question-container hidden">
+      <div class="question-title">
+        <i class="fas fa-network-wired" style="color:#800080;"></i> PAYMENT METHOD
+      </div>
+
+      <p class="method-text" style="font-weight: 700; text-align: center; margin-bottom: 15px;">
+        ✨ WHICH NETWORK WILL YOU USE TO PAY YOUR REGISTRATION FEE? 💵
+      </p>
+
+      <div class="options">
+        <div class="option-btn" data-network="Airtel" id="airtelBtn"><i class="fas fa-sim-card" style="color:#FF0000;"></i> 🔴 ① AIRTEL</div>
+        <div class="option-btn" data-network="MTN" id="mtnBtn"><i class="fas fa-sim-card" style="color:#FFD700;"></i> 🟡 ② MTN</div>
+      </div>
+
+      <div id="finalAction" class="hidden final-action">
+        <p style="text-align: center; font-weight: 600; margin-bottom: 10px; color: #0000FF;">
+          Click below to request the payment number from our agent.
+        </p>
+        <button class="btn whatsapp-btn" id="whatsappRedirect"><i class="fab fa-whatsapp"></i> NOTIFY AGENT VIA WHATSAPP</button>
+        <p class="final-hint" style="text-align: center;">Click to notify agent &amp; proceed</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- SPINNER OVERLAY -->
+  <div id="spinnerOverlay" class="spinner-overlay hidden">
+    <div class="spinner"></div>
+    <div class="spinner-text" id="spinnerText">Processing...</div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
